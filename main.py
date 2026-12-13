@@ -12,7 +12,7 @@ MAX_CHARS = 199
 
 LINE = (
     "★☆☆☆☆ I contain $4, a gym card from 2019, and receipts for 2 a.m. "
-    "'investments' — he treats me like an ATM with abandonment issues.\n"
+    "'investments': he treats me like an ATM with abandonment issues.\n"
 )
 
 
